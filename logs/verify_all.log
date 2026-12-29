@@ -1,0 +1,12 @@
+=== Primary Verification for Erdős Problem #825 ===
+[PASS] Theorem 1 exact rational proof at t0=60 (L0=216,000): gamma1=1.5464, gamma2=0.5106, lhs3/rhs3=1.0430, step3_ratio=5.67
+[PASS] Theorem 1 exact rational proof at t0=80 (L=512,000): gamma1=1.5706, gamma2=0.5266, lhs3/rhs3=1.0673
+[PASS] Backwards Block-Descent Lemma verified on adversarial multi-scale sequences
+[PASS] Corollary 1 explicit L(eps) = max(216000, ceil((42/eps)^3)) verified (eps coeff = 0.97369 < 1)
+[PASS] All 19 explicit small semiperfect witnesses verified
+[PASS] Smooth-part exhaustive case check: max_rho = 2/5 (= 0.400000), surviving=735, pruned=49
+[PASS] Exact Euler product prod_{p < 512000} p/(p-1) in [23.4165435325, 23.4165435325]
+[PASS] Certified exact upper bound for Theorem 3: C <= 23.29988646 < 23.30 < 24
+[PASS] Positive controls: known semiperfect numbers accepted; constructive prime pipeline in [1000,2000) built exact interval [95214, 99389] (len 4175) from 131 primes
+[PASS] All 4 negative controls rejected as expected (without 1430: rho = 3/7 > 2/5)
+ALL CHECKS PASSED in 0.03s.

@@ -1,0 +1,10 @@
+=== Independent Verification for Erdős Problem #825 ===
+[PASS] All 19 witnesses independently confirmed semiperfect via backtracking
+[PASS] Iterative smooth-part enumeration: max_rho = 2/5 (735 surviving states)
+[PASS] Direct per-M integer verification of Theorem 1 passed for all even M at t in {60..500}
+[PASS] Deterministic Miller-Rabin count < 512,000 = 42445; Decimal Euler product = 23.416543532506252
+[PASS] 50-digit Decimal Theorem 3 constant: C = 23.299653052832651 < 23.30 < 24
+[PASS] 50-digit Decimal check of Corollary 1 (K = 42) passed across 61 scales eps in [1e-10, 1]
+[PASS] Positive controls: 12 known semiperfect numbers accepted by backtracking
+[PASS] All 4 independent negative controls rejected as expected (weird 70,836,4030,5830 rejected; without 6435 rho=3/7; K=35 fails at eps=0.2)
+ALL INDEPENDENT CHECKS PASSED in 0.39s.
