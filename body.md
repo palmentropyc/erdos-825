@@ -28,7 +28,7 @@ Erdős Problem #825 (Benkoski and Erdős, 1974; Guy Problem B2, $25 prize) asks 
 Run `sh run_all.sh` ($< 1\text{ s}$, pure Python 3 stdlib, zero `assert`). It executes `verify_all.py` (sieve + scaled `Fraction` intervals + bitset DP) and `verify_independent.py` (deterministic Miller–Rabin + 50-digit `Decimal` + backtracking + per-$M$ integer checks), with positive and negative controls.
 
 ### What is not ours
-The qualitative solution of #825 and $(2+\varepsilon)$ rough-number theorem are due to Larsen (2026); the SGS single-block framework is due to Hisamoto (2026); the problem and $C > 2$ are due to Benkoski and Erdős (1974). Written by Google Gemini in Antigravity at Daniel Seijo's request and self-checked with pure-Python scripts; no human mathematician has reviewed this work.
+The qualitative solution of #825 and $(2+\varepsilon)$ rough-number theorem are due to Larsen (2026); the SGS single-block framework is due to Hisamoto (2026); the problem and $C > 2$ are due to Benkoski and Erdős (1974). Written by Google Gemini in Antigravity at Daniel Seijo's request and self-checked with pure-Python scripts; the paragraph "Accounting" in the proof of Theorem 2 was added by Claude Opus 5.6 after a review; no human mathematician has reviewed this work.
 
 ### Status
 Partial result (all-$n$ quantitative improvement and elementary polynomial-$(2+\varepsilon)$ proof on a settled problem).

@@ -217,7 +217,25 @@ Let $L \ge 216{,}000$ be an integer, and let $m \ge 1$ be an $L$-rough integer w
 
    - **Step (IV):** For each $s = h + 1, \dots, l - 2$, append $Q_k \cdot \binom{G_k}{s}_\Pi$ in increasing order (transition from $s - 1$: $\sum_{b \in \binom{G_k}{s-1}_\Pi} Q_k b \ge \binom{l}{2} Q_k p_1 \cdots p_{s-1} > Q_k p_1 \cdots p_s$, and consecutive ratios $< 2$), and then append all $a b$ with $a \mid Q_k, a < Q_k, b \in \binom{G_k}{s}_\Pi$ (each $< Q_k b$). Finally, for $s = l - 1$, the sum of $Q_k \cdot \binom{G_k}{l-2}_\Pi$ is $\ge \binom{l}{2} \frac{N_k}{4 y_k^2} > \frac{N_k}{y_k} \ge \frac{N_k}{p_l}$, so we append $N_k/p_l < N_k/p_{l-1} < \dots < N_k/p_1$ (all $< 2 N_k/p_l$), followed by all $a (M_k/p)$ with $a \mid Q_k, a < Q_k, p \in G_k$ (each $< N_k/p_l$).
 
-   Every proper divisor $a b$ of $N_k$ with $a \mid Q_k$ and $b \mid M_k, b < M_k$ (outside $D_0$) has now been included exactly once! Since $\sum_{d \in D_0} d < 2 l y_k + 4 l y_k^2 < 5 l y_k^2$ and $N_k \ge M_k \ge y_k^l$ with $l \ge 12{,}961$, we have $\sum_{d \in D_0} d < \frac{N_k}{2 y_k}$. Thus the SGS span after Step (IV) is
+   **Accounting: why every divisor is used exactly once.** Since $\gcd(Q_k, M_k) = 1$, every divisor $d$ of $N_k$ is $d = a b$ for exactly one pair $(a, b)$ with $a \mid Q_k$ and $b \mid M_k$. Put $s := \omega(b)$, so $0 \le s \le l$, and $s = l$ means $b = M_k$. The steps add the following pairs, and nothing else:
+
+   | Step | Pairs $(a, b)$ added |
+   |:---|:---|
+   | $D_0$ (Step I) | $a = 1$, $s = 1$; and $a = 1$, $s = 2$ with $p_1 \mid b$ |
+   | Step (II) | $a = 1$, $s = 2$ with $p_1 \nmid b$; and $a = 1$, $3 \le s \le h$ |
+   | Step (III), $a = 1$ | $b = 1$, that is $s = 0$ |
+   | Step (III), each $a > 1$ | first all $b$ with $s = h$, then all $b$ with $0 \le s < h$ |
+   | Step (IV), each $s = h+1, \dots, l-1$ | first $a = Q_k$ with all $b$ with $\omega(b) = s$, then every $a < Q_k$ with the same $b$ |
+   | Step (V) | $s = l$ and $a < Q_k$ |
+
+   - *Step (III) covers $s \le h$ once.* For $a = 1$, the first two rows contain every $b$ with $1 \le s \le h$ exactly once, and Step (III) adds the only missing one, $b = 1$. For $a > 1$, nothing with this $a$ was used before, because $D_0$ and Step (II) only contain pairs with $a = 1$. Step (III) goes through the divisors $a > 1$ of $Q_k$ one at a time, each of them once, and for this $a$ it adds the $b$ with $s = h$ and the $b$ with $s < h$. These two families are disjoint, and together they are all $b$ with $s \le h$. Pairs with different $a$ are different divisors.
+   - *The choice of $q$ does not matter.* An integer $a > 1$ can have several factorizations $a = a' q$ with $q \in P_{<k}$. The factorization is used only to show that the first new element $a A_{\text{lo}}$ is at most the current span: $a A_{\text{lo}} < a' A_{\text{hi}}$, and $a' A_{\text{hi}}$ was added earlier because $\omega(a') < \omega(a)$. One such $q$ is enough. The set of divisors that is added depends on $a$ only, so no divisor is added once for each $q$.
+   - *The order matters only for the gaps.* The set $\{a b : s \le h\}$ does not depend on the order in which the $a$ are taken. The order by $\omega(a)$ guarantees that $a'$ comes before $a$.
+   - *Steps (IV) and (V).* Step (IV) adds, for each $s$ with $h < s < l$, every pair with $\omega(b) = s$ once. So after Step (IV) the pairs used are exactly those with $b < M_k$. The remaining proper divisors are $a M_k$ with $a < Q_k$. For such an $a$ let $j < k$ be the largest index with $M_j \nmid a$. Then $a M_k = a_1 b_1 \prod_{r=j+1}^{k} M_r$ with $a_1 \mid Q_j$, $b_1 \mid M_j$, $b_1 < M_j$, which is an element of $\mathcal{B}_j$ in Step (V); since $j$, $a_1$ and $b_1$ are determined by $a$, each of these divisors is added once.
+
+   If $k = 0$, then $Q_k = 1$: the row for $a > 1$, the part $a < Q_k$ of the row of Step (IV), and the row of Step (V) are empty.
+
+   The sum of all $a b$ with $a \mid Q_k$, $b \mid M_k$, $b < M_k$ is therefore $\sigma(Q_k)(\sigma(M_k) - M_k) = N_k w_k$, and the elements added in Steps (II)–(IV) are these divisors without those of $D_0$. That no divisor is missing gives this sum; that none is repeated makes the final representation of $N_k$ a sum of distinct divisors. Since $\sum_{d \in D_0} d < 2 l y_k + 4 l y_k^2 < 5 l y_k^2$ and $N_k \ge M_k \ge y_k^l$ with $l \ge 12{,}961$, we have $\sum_{d \in D_0} d < \frac{N_k}{2 y_k}$. Thus the SGS span after Step (IV) is
    $$S^{(k)} = F + \sigma(Q_k)(\sigma(M_k) - M_k) - \sum_{d \in D_0} d > N_k\!\left(w_k - \frac{1}{2 y_k}\right).$$
 
    - **Step (V) (Descending through blocks $j = k - 1, \dots, 0$):** For each $j = k - 1, k - 2, \dots, 0$, let $\mathcal{B}_j := \{a b \prod_{r=j+1}^k M_r : a \mid Q_j,\, b \mid M_j,\, b < M_j\}$. The sets $\mathcal{B}_{k-1}, \dots, \mathcal{B}_0$ are pairwise disjoint, disjoint from Steps (I)–(IV), and satisfy $\sum_{d \in \mathcal{B}_j} d = N_k w_j$ and $\max(\mathcal{B}_j) \le N_k / y_j$. Before appending $\mathcal{B}_j$, the current SGS span is

@@ -57,3 +57,7 @@ Every search below was executed on 2026-12-29:
 
 - Pushing $C$ below $20$ via rough-number reduction alone is limited by the Euler product $\prod_{p < L} \frac{p}{p-1} \asymp \log L$ and the $x^{2/3}$ vs $x/\log x$ crossover near $x \sim 10^5$. Replacing $x^{2/3}$ by an explicit $O(\sqrt{x})$ subset-sum interval theorem (à la Sárközy / Conlon–Fox–Pham) could potentially lower $L$ to $\sim 10^4$ and $C$ to $\sim 15$, but would require substantially heavier additive-combinatorial machinery and still cannot approach the conjectured $C = 3$ or the odd-weird barrier $C = 4$.
 - Every single step of our proof has been checked by two independent pure-Python scripts, but no human mathematician has reviewed the manuscript.
+
+## 5. Change after review (2026-12-31)
+
+A review (submission `e5rrab`) asked for a short account of why Step (III) of Theorem 2 covers every divisor exactly once. `PROOF.md` now has a paragraph "Accounting" after Step (IV): a table of the pairs $(a, b)$ that each step adds, the reason why the choice of the prime $q$ in $a = a' q$ creates no repetition, and the same count for Steps (IV) and (V). Claude Opus 5.6 in Claude Code wrote it after going through Steps (I)–(V) by hand. No statement, constant or program changed.
